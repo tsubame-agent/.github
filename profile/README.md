@@ -1,10 +1,9 @@
 <div align="center">
 
-<img src="https://github.com/tsubame-agent.png?size=240" width="120" alt="Tsubame" />
+<img src="https://raw.githubusercontent.com/tsubame-agent/.github/main/profile/banner.jpg" width="100%" alt="Tsubame — The team agent that comes home." />
 
-# Tsubame
-
-### The team agent that comes home.
+<br />
+<br />
 
 A swallow returns to the same nest every year.<br />
 Tsubame returns to your team — carrying notices, watching tasks,<br />
@@ -26,45 +25,23 @@ and keeping the shared memory where it belongs: with the team.
 
 </div>
 
-Classes, clubs, and student organizations run on small, endless chores:
-notices that must reach the right people, tasks someone has to chase,
-spreadsheets nobody wants to reconcile. Tsubame takes the chores,
-so people can keep the decisions.
+Every team runs on work nobody sees: notices that have to reach the right people,
+tasks that need someone to follow up, files that need sorting before anyone can use them.
+Tsubame carries that work — so the team can spend its attention on the decisions,
+not the chores around them.
 
-<table align="center">
-<tr>
-<td align="center" width="33%">
+**Notice** — The right message, to the right people, with receipts.
 
-**Notice**
+**Follow-up** — Tasks tracked deterministically, reminders sent on time.
 
-The right message, to the right people, with receipts.
-
-</td>
-<td align="center" width="33%">
-
-**Follow-up**
-
-Tasks tracked deterministically, reminders sent on time.
-
-</td>
-<td align="center" width="33%">
-
-**Files**
-
-Messy spreadsheets cleaned, checked, and summarized.
-
-</td>
-</tr>
-</table>
+**Files** — Messy spreadsheets cleaned, checked, and summarized.
 
 ## Principles
 
-| | |
-|---|---|
-| **Small core** | Everything else an extension. |
-| **Deterministic where it matters** | Identity, permissions, and state live in code, not in a prompt. |
-| **Lightweight by design** | Never at the cost of capability. |
-| **Built in the open** | For the teams who will run it. |
+- **Small core, everything else an extension.**
+- **Deterministic where it matters** — identity, permissions, and state live in code, not in a prompt.
+- **Lightweight by design** — never at the cost of capability.
+- **Built in the open**, for the teams who will run it.
 
 ---
 
