@@ -49,27 +49,37 @@ not the chores around them.
 <sub>燕子 · tsubame-agent</sub>
 </div>
 
+## Architecture
+
+```mermaid
+flowchart TB
+    U[Team members] --> C[Chat channels]
+    C --> A[Main agent<br/>one session per conversation]
+    A --> W[Workers<br/>isolated context, smaller permissions]
+    A --> P[Plugins<br/>tools, rules, triggers]
+    P --> N[Notices]
+    P --> F[Follow-ups]
+    P --> D[Files]
+    A --> S[(SQLite<br/>identity, approvals, audit, memory)]
+    W --> S
+    P --> S
+```
+
 ## Roadmap
 
-**Now — first loop running**
-- Harness architecture: a main agent per conversation, isolated workers for heavy tasks, plugins for tools, rules, and triggers
-- QQ official bot channel connected and tested live: private chat, commands, notices, files
-- Identity, permissions, approvals, and audit stored in SQLite; group messages isolated by group
-- Plugin model: core plugins pre-authorized, outer plugins enabled manually by an admin
+```mermaid
+timeline
+    title Tsubame roadmap
+    Now : Core harness running
+        : QQ channel live
+        : Identity and approvals
+    Next : Notices end to end
+         : Follow-up task board
+         : File handling
+         : Role-based panel
+    Later : Public release
+          : Community adapters
+          : Plugin marketplace
+```
 
-**Next — three lines end to end**
-- Notices: draft, preview, approve, send, receipts
-- Follow-ups: task board plugin, scheduled wake-ups, reminders with confirmation
-- Files: receive, read, check, and summarize spreadsheets and documents
-- Role-based panel: maintainers see system state, not message bodies
-
-**Later — open it up**
-- Public release with license and installable package
-- Community adapters for other chat platforms
-- Plugin marketplace: prompts, skills, and MCP tools as installable packs
-
-## Status
-
-Building in the open, currently in private development. The core runs today;
-the three lines above are being hardened against real group usage before
-the first public release.
+Building in the open, currently in private development.
