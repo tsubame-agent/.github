@@ -51,35 +51,10 @@ not the chores around them.
 
 ## Architecture
 
-```mermaid
-flowchart TB
-    U[Team members] --> C[Chat channels]
-    C --> A[Main agent<br/>one session per conversation]
-    A --> W[Workers<br/>isolated context, smaller permissions]
-    A --> P[Plugins<br/>tools, rules, triggers]
-    P --> N[Notices]
-    P --> F[Follow-ups]
-    P --> D[Files]
-    A --> S[(SQLite<br/>identity, approvals, audit, memory)]
-    W --> S
-    P --> S
-```
+<img src="https://raw.githubusercontent.com/tsubame-agent/.github/main/profile/architecture.svg" width="100%" alt="Tsubame architecture" />
 
 ## Roadmap
 
-```mermaid
-timeline
-    title Tsubame roadmap
-    Now : Core harness running
-        : QQ channel live
-        : Identity and approvals
-    Next : Notices end to end
-         : Follow-up task board
-         : File handling
-         : Role-based panel
-    Later : Public release
-          : Community adapters
-          : Plugin marketplace
-```
+<img src="https://raw.githubusercontent.com/tsubame-agent/.github/main/profile/roadmap.svg" width="100%" alt="Tsubame roadmap" />
 
 Building in the open, currently in private development.
