@@ -48,3 +48,28 @@ not the chores around them.
 <div align="center">
 <sub>燕子 · tsubame-agent</sub>
 </div>
+
+## Roadmap
+
+**Now — first loop running**
+- Harness architecture: a main agent per conversation, isolated workers for heavy tasks, plugins for tools, rules, and triggers
+- QQ official bot channel connected and tested live: private chat, commands, notices, files
+- Identity, permissions, approvals, and audit stored in SQLite; group messages isolated by group
+- Plugin model: core plugins pre-authorized, outer plugins enabled manually by an admin
+
+**Next — three lines end to end**
+- Notices: draft, preview, approve, send, receipts
+- Follow-ups: task board plugin, scheduled wake-ups, reminders with confirmation
+- Files: receive, read, check, and summarize spreadsheets and documents
+- Role-based panel: maintainers see system state, not message bodies
+
+**Later — open it up**
+- Public release with license and installable package
+- Community adapters for other chat platforms
+- Plugin marketplace: prompts, skills, and MCP tools as installable packs
+
+## Status
+
+Building in the open, currently in private development. The core runs today;
+the three lines above are being hardened against real group usage before
+the first public release.
